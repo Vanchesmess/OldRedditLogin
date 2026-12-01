@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reddit login</title>
+<style>
+  body{font-family:-apple-system,Helvetica,sans-serif;margin:0;padding:24px;background:#fff}
+  input,button{display:block;width:100%;box-sizing:border-box;font-size:17px;padding:12px;margin:0 0 12px;border:1px solid #ccc;border-radius:8px}
+  button{background:#ff4500;color:#fff;border:0}
+</style>
+</head>
+<body>
+  <h2>Вход в Reddit</h2>
+  <form method="post" action="https://old.reddit.com/post/login">
+    <input type="hidden" name="op" value="login-main">
+    <input type="text" name="user" placeholder="Логин" autocapitalize="none" autocorrect="off">
+    <input type="password" name="passwd" placeholder="Пароль">
+    <input type="hidden" name="rem" value="on">
+    <button type="submit">Войти</button>
+  </form>
+</body>
+</html>
